@@ -22,16 +22,20 @@ In Java, "=" means the value before the equals sign is set equal to the value af
 ## Working with variables
 We can do math using variables just like any other number. Java will substitute the variable for its value when the code is run. Consider this example:
 
-    int a = 10;
-    int b = 20;
+    int a = 5 + 5;
+    int b = 30 - 10;
     int c = a - b;
 
 The variable c is equal to -10 because a (10) - b (20) = -10.
 
-Almost any operation that can be done on a calculator will work in Java. Addition and subtraction use + and - respectively. The symbol for multiplication is *, and division uses /
+Almost any operation that can be done on a calculator will work in Java. Addition and subtraction use + and - respectively. The symbol for multiplication is *, and division uses /. Java uses the correct order of operations, and will accept parentheses. To illustrate:
 
+    double a = 1.5 * (2.0 + 4.0); // 9.0 
+    double b = 3.0 + 16.0 / 4.0; // 7.0
 
+Mixing and matching data types is usually allowed, but keep in mind a few quirks of Java:
+* Assigning a decimal value to a whole number type **always rounds down**. `int round = 1.5` will set "round" to the value 1.
+* Dividing a whole number by another whole number will round the result down, even when assigning to a floating point type. `double round = 3 / 2;` will set the value of "round" to 1.0
+* If either number in an operation contains a decimal, the result will as well.
 
-
-
-
+    
