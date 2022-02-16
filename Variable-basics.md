@@ -35,7 +35,7 @@ Almost any operation that can be done on a calculator will work in Java. Additio
 
 Mixing and matching data types is usually allowed, but keep in mind a few quirks of Java:
 * Assigning a decimal value to a whole number type **always rounds down**. `int round = 1.5` will set "round" to the value 1.
-* Dividing a whole number by another whole number will round the result down, even when assigning to a floating point type. `double round = 3 / 2;` will set the value of "round" to 1.0
+* Dividing a whole number by another whole number will round the result down, even when assigning to a floating point type. `double round = 3 / 2;` will set "round" equal to 1.0
 * If either number in an operation contains a decimal, the result will as well.
 
     
