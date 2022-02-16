@@ -19,6 +19,8 @@ Once a variable has been declared, we can assign it a value. Variable assignment
 
 Variable declaration can be done all at once, for example `double ex = 2.5;` would have the same effect as `double ex; ex = 2.5;`
 In Java, "=" means the value before the equals sign is set equal to the value after it. This means `ex = 2.5;` is valid, but `2.5 = ex;` is not.
+
+Boolean types can be assigned to either true or false, for example: `boolean t = true; boolean f = false;`. A boolean can also be assigned to a truth statement. `boolean b = 5 > x;` assigns b to true if the variable `x` is less than five, otherwise b is false. Truth statements can take many different forms, and will be covered in the next lesson.
 ## Working with variables
 We can do math using variables just like any other number. Java will substitute the variable for its value when the code is run. Consider this example:
 
