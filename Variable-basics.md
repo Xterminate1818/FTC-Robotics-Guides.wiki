@@ -1,4 +1,4 @@
-# Variable Types
+## Variable Types
 Java uses **variables** to keep track of information in code. Variables are useful to track things like a Robot's position, orientation, and speed. Variables are divided up into different **types**, each designed for a different kind of information.
 ### Most useful types:
 * **int**     - Any whole number, positive or negative. (1, 3, -2, 99999)
@@ -10,8 +10,26 @@ Every type has limitations in the size or precision of the numbers they store. T
 * **float**   - Same as double, but less precise. Must end with the letter 'f'. (1.5f, -2.61F, 3.f)
 * **byte**    - Any whole number between -128 and 127.
 * **short**   - Any whole number between -32,768 and 32,767.
-* **long**    - Much larger alternative to int, can store extremely large whole numbers. Must end with l (4l, 15L, 99999999999L)
-# Creating Variables
+* **long**    - Much larger alternative to int, can store extremely large whole numbers. Must end with L (4L, 15L, 99999999999L)
+## Creating Variables
+### Declaration
+Variables must be declared before they are used. Variable declarations follow the format `variable_type variable_name`, for example: `double ex` creates a variable with type "double" and with the name "ex".
+### Assignment
+Once a variable has been declared, we can assign it a value. Variable assignment follow the format `variable_name = value`, for example `ex = 2.5` assigns the value 2.5 to the variable "ex". This will only work if we have already declared a variable named "ex" with the type "double". 
+
+Variable declaration can be done all at once, for example `double ex = 2.5;` would have the same effect as `double ex; ex = 2.5;`
+In Java, "=" means the value before the equals sign is set equal to the value after it. This means `ex = 2.5;` is valid, but `2.5 = ex;` is not.
+## Working with variables
+We can do math using variables just like any other number. Java will substitute the variable for its value when the code is run. Consider this example:
+
+    int a = 10;
+    int b = 20;
+    int c = a - b;
+
+The variable c is equal to -10 because a (10) - b (20) = -10.
+
+Almost any operation that can be done on a calculator will work in Java. Addition and subtraction use + and - respectively. The symbol for multiplication is *, and division uses /
+
 
 
 
