@@ -21,6 +21,3 @@ Defining a function does not actually do anything on its own. We have to use the
 setMotorPower(0.5);
 ```
 will execute the function we just wrote using the value `0.5` as an argument. If the function has no arguments, we still have to provide an empty set of parentheses.
-
-### Functions are EVERYWHERE
-Java has hundreds of pre-written functions. In addition to these, FTC provides many more functions specific to controlling our robot. Any time you see a set of parentheses after a word, you can usually assume that word refers to a function. 
